@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Ste 💜</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&family=Playfair+Display&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin:0;
+  font-family:Poppins;
+  overflow-x:hidden;
+  color:white;
+}
+
+/* LOCK SCREEN */
+#lockscreen {
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:linear-gradient(135deg,#C8A2FF,#6A4C93);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index:9999;
+  transition:0.5s;
+}
+
+.lock-box {
+  background:rgba(255,255,255,0.15);
+  backdrop-filter:blur(15px);
+  padding:40px;
+  border-radius:20px;
+  text-align:center;
+}
+
+.lock-box input {
+  padding:10px;
+  border-radius:10px;
+  border:none;
+  margin-top:10px;
+}
+
+.lock-box button {
+  margin-top:15px;
+  padding:10px 20px;
+  border:none;
+  border-radius:20px;
+  background:#6A4C93;
+  color:white;
+}
+
+#error { color:#ffdede; }
+
+/* FLOATING ELEMENTS */
+.floating {
+  position:fixed;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+  z-index:0;
+}
+
+.floating span {
+  position:absolute;
+  bottom:-50px;
+  animation:floatUp 12s linear infinite;
+  font-size:22px;
+}
+
+@keyframes floatUp {
+  0% {transform:translateY(0); opacity:0;}
+  50% {opacity:1;}
+  100% {transform:translateY(-100vh); opacity:0;}
+}
+
+/* HERO */
+.hero {
+  height:100vh;
+  background:
+    radial-gradient(circle at top, rgba(255,255,255,0.2), transparent),
+    linear-gradient(rgba(0,0,0,0.6), rgba(106,76,147,0.7)),
+    url('images/pic1.jpg') center/cover no-repeat;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+h1 {
+  font-family:Playfair Display;
+  font-size:3em;
+  text-shadow:0 0 20px rgba(200,162,255,0.9);
+}
+
+button {
+  padding:12px 25px;
+  border:none;
+  border-radius:30px;
+  background:linear-gradient(135deg,#C8A2FF,#6A4C93);
+  color:white;
+  cursor:pointer;
+}
+
+/* SECTION */
+.section {
+  padding:60px 20px;
+  background:#E6D9FF;
+  color:#333;
+  text-align:center;
+}
+
+/* SLIDER */
+.slider {
+  overflow:hidden;
+}
+
+.track {
+  display:flex;
+  animation:scroll 20s linear infinite;
+}
+
+.track img {
+  width:250px;
+  margin:10px;
+  border-radius:15px;
+}
+
+@keyframes scroll {
+  0% {transform:translateX(0);}
+  100% {transform:translateX(-50%);}
+}
+
+/* MESSAGE */
+.message {
+  height:100vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(106,76,147,0.8)),
+    url('images/pic3.jpg') center/cover no-repeat;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.card {
+  background:rgba(255,255,255,0.1);
+  backdrop-filter:blur(12px);
+  padding:30px;
+  border-radius:20px;
+  max-width:600px;
+}
+
+/* MUSIC BUTTON */
+.music-btn {
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  border:none;
+  background:#6A4C93;
+  color:white;
+  font-size:20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- LOCK -->
+<div id="lockscreen">
+  <div class="lock-box">
+    <h1>A Little Surprise</h1>
+    <p>Enter secret code ✨</p>
+    <input type="password" id="password">
+    <br>
+    <button onclick="unlock()">Unlock </button>
+    <p id="error"></p>
+  </div>
+</div>
+
+<!-- FLOATING -->
+<div class="floating">
+  <span>✨</span><span>💖</span><span>🌙</span><span>⭐</span>
+  <span>🍦</span><span>✨</span><span>💖</span><span>⭐</span>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Happy Birthday Stacie 💜</h1>
+  <p>A star, a vibe, a whole seagyal ✨🌙</p>
+  <button onclick="scrollDown()">Enter 💌</button>
+</div>
+
+<!-- MEMORIES -->
+<div class="section">
+  <h1 style="color:#6A4C93;">Moments With You 💜❤️🤍</h1>
+
+  <div class="slider">
+    <div class="track">
+      <img src="images/pic2.jpg">
+      <img src="images/pic5.jpg">
+      <img src="images/pic3.jpg">
+      <img src="images/pic4.jpg">
+      <img src="images/pic2.jpg">
+      <img src="images/pic5.jpg">
+    </div>
+  </div>
+</div>
+
+<!-- MESSAGE -->
+<div class="message">
+  <div class="card">
+    <h1>A Letter To You 💜</h1>
+    <p>
+    Happy Birthday beautiful Stacie ❤️<br><br>
+    You’re not just a friend, you’re a whole vibe, a light that never dims ✨<br><br>
+    Like the moon 🌙 and stars ⭐, you shine even in the darkest moments.<br><br>
+    Life with you feels sweet… like ice cream on a perfect day 🍦<br><br>
+    I’m grateful for every laugh, every memory, every moment with you.<br><br>
+    <strong>Forever your person 💜</strong><!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday Stacie 💜</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&family=Playfair+Display&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin:0;
+  font-family:Poppins;
+  overflow-x:hidden;
+  color:white;
+}
+
+/* LOCK SCREEN */
+#lockscreen {
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:linear-gradient(135deg,#C8A2FF,#6A4C93);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  z-index:9999;
+  transition:0.5s;
+}
+
+.lock-box {
+  background:rgba(255,255,255,0.15);
+  backdrop-filter:blur(15px);
+  padding:40px;
+  border-radius:20px;
+  text-align:center;
+}
+
+.lock-box input {
+  padding:10px;
+  border-radius:10px;
+  border:none;
+  margin-top:10px;
+}
+
+.lock-box button {
+  margin-top:15px;
+  padding:10px 20px;
+  border:none;
+  border-radius:20px;
+  background:#6A4C93;
+  color:white;
+}
+
+#error { color:#ffdede; }
+
+/* FLOATING ELEMENTS */
+.floating {
+  position:fixed;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+  z-index:0;
+}
+
+.floating span {
+  position:absolute;
+  bottom:-50px;
+  animation:floatUp 12s linear infinite;
+  font-size:22px;
+}
+
+@keyframes floatUp {
+  0% {transform:translateY(0); opacity:0;}
+  50% {opacity:1;}
+  100% {transform:translateY(-100vh); opacity:0;}
+}
+
+/* HERO */
+.hero {
+  height:100vh;
+  background:
+    radial-gradient(circle at top, rgba(255,255,255,0.2), transparent),
+    linear-gradient(rgba(0,0,0,0.6), rgba(106,76,147,0.7)),
+    url('images/pic1.jpg') center/cover no-repeat;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+h1 {
+  font-family:Playfair Display;
+  font-size:3em;
+  text-shadow:0 0 20px rgba(200,162,255,0.9);
+}
+
+button {
+  padding:12px 25px;
+  border:none;
+  border-radius:30px;
+  background:linear-gradient(135deg,#C8A2FF,#6A4C93);
+  color:white;
+  cursor:pointer;
+}
+
+/* SECTION */
+.section {
+  padding:60px 20px;
+  background:#E6D9FF;
+  color:#333;
+  text-align:center;
+}
+
+/* SLIDER */
+.slider {
+  overflow:hidden;
+}
+
+.track {
+  display:flex;
+  animation:scroll 20s linear infinite;
+}
+
+.track img {
+  width:250px;
+  margin:10px;
+  border-radius:15px;
+}
+
+@keyframes scroll {
+  0% {transform:translateX(0);}
+  100% {transform:translateX(-50%);}
+}
+
+/* MESSAGE */
+.message {
+  height:100vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(106,76,147,0.8)),
+    url('images/pic3.jpg') center/cover no-repeat;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.card {
+  background:rgba(255,255,255,0.1);
+  backdrop-filter:blur(12px);
+  padding:30px;
+  border-radius:20px;
+  max-width:600px;
+}
+
+/* MUSIC BUTTON */
+.music-btn {
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  border:none;
+  background:#6A4C93;
+  color:white;
+  font-size:20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- LOCK -->
+<div id="lockscreen">
+  <div class="lock-box">
+    <h1>💜 A Little Surprise</h1>
+    <p>Enter secret code ✨</p>
+    <input type="password" id="password">
+    <br>
+    <button onclick="unlock()">Unlock 💌</button>
+    <p id="error"></p>
+  </div>
+</div>
+
+<!-- FLOATING -->
+<div class="floating">
+  <span>✨</span><span>💖</span><span>🌙</span><span>⭐</span>
+  <span>🍦</span><span>✨</span><span>💖</span><span>⭐</span>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Happy Birthday Stacie 💜</h1>
+  <p>A star, a vibe, a whole seagyal ✨🌙</p>
+  <button onclick="scrollDown()">Enter 💌</button>
+</div>
+
+<!-- MEMORIES -->
+<div class="section">
+  <h1 style="color:#6A4C93;">Moments With You 💜</h1>
+
+  <div class="slider">
+    <div class="track">
+      <img src="images/pic2.jpg">
+      <img src="images/pic5.jpg">
+      <img src="images/pic3.jpg">
+      <img src="images/pic4.jpg">
+      <img src="images/pic2.jpg">
+      <img src="images/pic5.jpg">
+    </div>
+  </div>
+</div>
+
+<!-- MESSAGE -->
+<div class="message">
+  <div class="card">
+    <h1>A Letter To You 💜</h1>
+    <p>
+    Happy Birthday beautiful Stacie ❤️<br><br>
+    You’re not just a friend, you’re a whole vibe, a seagyal, a light that never dims ✨<br><br>
+    Like the moon 🌙 and stars ⭐, you shine even in the darkest moments.<br><br>
+    Life with you feels sweet… like ice cream on a perfect day 🍦<br><br>
+    I’m grateful for every laugh, every memory, every moment with you.<br><br>
+    <strong>Forever your person 💜</strong>
+    </p>
+  </div>
+</div>
+
+<!-- MUSIC -->
+<button class="music-btn" onclick="playMusic()">🎵</button>
+<iframe id="musicFrame" width="0" height="0" allow="autoplay"></iframe>
+
+<script>
+function unlock(){
+  let pass = document.getElementById("password").value;
+  if(pass === "HiSte"){
+    document.getElementById("lockscreen").style.display = "none";
+  } else {
+    document.getElementById("error").innerText = "Wrong code 💔";
+  }
+}
+
+function playMusic(){
+  document.getElementById("musicFrame").src =
+  "https://www.youtube.com/embed/ZQO5GcNbATc?autoplay=1&loop=1&playlist=ZQO5GcNbATc";
+}
+
+function scrollDown(){
+  window.scrollTo({top:window.innerHeight, behavior:'smooth'});
+}
+</script>
+
+</body>
+</html>
+    </p>
+  </div>
+</div>
+
+<!-- MUSIC -->
+<button class="music-btn" onclick="playMusic()">🎵</button>
+<iframe id="musicFrame" width="0" height="0" allow="autoplay"></iframe>
+
+<script>
+function unlock(){
+  let pass = document.getElementById("password").value;
+  if(pass === "HiSte"){
+    document.getElementById("lockscreen").style.display = "none";
+  } else {
+    document.getElementById("error").innerText = "Wrong code 💔";
+  }
+}
+
+function playMusic(){
+  document.getElementById("musicFrame").src =
+  "https://www.youtube.com/embed/ZQO5GcNbATc?autoplay=1&loop=1&playlist=ZQO5GcNbATc";
+}
+
+function scrollDown(){
+  window.scrollTo({top:window.innerHeight, behavior:'smooth'});
+}
+</script>
+
+</body>
+</html>
